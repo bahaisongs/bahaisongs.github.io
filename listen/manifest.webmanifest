@@ -1,0 +1,11 @@
+{
+  "name": "Bahá’í Songs",
+  "short_name": "Bahá’í Songs",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f9f6ef",
+  "theme_color": "#f9f6ef",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

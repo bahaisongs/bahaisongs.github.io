@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f9f6ef">
+    <title>Tuimbe Pamoja · Bahá’í Songs</title>
+    <link rel="stylesheet" href="/listen/tailwind-0d402461aee2c729.css" integrity="sha384-EaMwU2ebR3vNKBbBIC7ynQeayR0IFM5/keu8QxFTyrvklYCu9icbOMBQcCjl1r/W"/>
+    
+    
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    
+<script type="module">
+import init, * as bindings from '/listen/bahai-songs-c35a69a2c00e0b30.js';
+
+const wasm = await init({ module_or_path: '/listen/bahai-songs-a4edde8ae0a65590_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+  <link rel="modulepreload" href="/listen/bahai-songs-c35a69a2c00e0b30.js" crossorigin="anonymous" integrity="sha384-xp2aJZnLTe+BDO1fYdw1CkF/hzZBC8X6kvT62lLpsjz0PUEk1+IP9g/R7Qx4xl/G"><link rel="preload" href="/listen/bahai-songs-a4edde8ae0a65590_bg.wasm" crossorigin="anonymous" integrity="sha384-BTmN/9TZX7WiXzwA2I0vK7D5YnEB/8G+ZbByiGms2wh9EuaZA1rtcu+uLFaFw0FH" as="fetch" type="application/wasm"></head>
+  <body></body>
+</html>

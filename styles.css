@@ -1,103 +1,50 @@
-:root {
-    color-scheme: light;
-    color: #22382f;
-    background: #f9f6ef;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-}
-
-* {
-    box-sizing: border-box;
-}
-
 body {
-    display: grid;
-    grid-template-rows: 1fr auto;
-    min-height: 100vh;
-    min-height: 100svh;
+    font-family: Helvetica, sans-serif;
     margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    height: 100vh;
 }
 
-.landing {
-    display: grid;
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-    align-items: center;
-    gap: clamp(2rem, 7vw, 6rem);
-    width: min(100%, 66rem);
-    margin: auto;
-    padding: clamp(1.5rem, 6vw, 5rem);
-}
-
-.collection {
-    margin: 0 0 0.85rem;
-    color: #496957;
-    font-size: 0.875rem;
-    font-weight: 650;
-    letter-spacing: 0.09em;
-    text-transform: uppercase;
+.container {
+    background-color: white;
+    border-radius: 8px;
+    text-align: center;
+    width: 600px;
 }
 
 h1 {
-    margin: 0;
-    font: 500 clamp(3rem, 6vw, 5rem) / 1 Georgia, serif;
-    letter-spacing: -0.045em;
+    color: #111;
 }
 
-.description {
-    max-width: 28rem;
-    margin: 1.25rem 0 1.65rem;
-    color: #475d50;
-    font-size: 1.1rem;
-    line-height: 1.65;
+p, li {
+    color: #111;
 }
 
-.listen-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.75rem;
-    min-height: 3rem;
-    padding: 0.65rem 1rem;
-    border-radius: 0.6rem;
-    color: #fff;
-    background: #183d35;
-    font-weight: 650;
+.button-container {
+    margin-top: 20px;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
     text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: background-color 0.3s;
 }
 
-.listen-link:hover {
-    background: #27584a;
+.appstore img, .googleplay img, .huawei img {
+    height: 48px;
+    width: auto; /* Maintain aspect ratio */
 }
 
-a:focus-visible {
-    outline: 2px solid #496957;
-    outline-offset: 4px;
-}
-
-.cover {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 1rem;
-    box-shadow: 0 1rem 2.4rem #22382f24;
-}
-
-.footer {
-    width: min(100%, 66rem);
-    margin: 0 auto;
-    padding: 1.25rem clamp(1.5rem, 6vw, 5rem);
-    font-size: 0.875rem;
-}
-
-.footer a {
-    color: #475d50;
-    text-underline-offset: 0.2em;
-}
-
-@media (max-width: 670px) {
-    .landing {
-        grid-template-columns: 1fr;
-    }
-
-    .cover {
-        max-width: 18rem;
+@media (max-width: 640px) {
+    .container {
+        width: 90%; /* Makes the container responsive */
+        padding: 10px; /* Adds padding for smaller screens */
     }
 }

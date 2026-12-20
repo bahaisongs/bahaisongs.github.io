@@ -48,3 +48,39 @@ p, li {
         padding: 10px; /* Adds padding for smaller screens */
     }
 }
+.listen-button, .recommended-store {
+    display: block;
+    width: fit-content;
+    min-width: 9rem;
+    margin: 0 auto 10px;
+    padding: 12px 20px;
+    border: 1px solid #183d35;
+    border-radius: 8px;
+    color: #183d35;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.listen-button {
+    background: #183d35;
+    color: white;
+}
+
+.recommended-store[hidden] {
+    display: none;
+}
+
+.store-options {
+    margin: 12px 0 24px;
+}
+
+.store-options summary {
+    width: fit-content;
+    margin: auto;
+    cursor: pointer;
+}
+
+.store-options ul {
+    list-style: none;
+    padding: 0;
+}

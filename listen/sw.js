@@ -1,8 +1,8 @@
 
 const scope = new URL(self.registration.scope);
 const prefix = 'bahai-songs-shell-' + encodeURIComponent(scope.pathname) + '-';
-const cacheName = prefix + "252454cba22ae8b52938e0e98afa6d71cfb645f70298c97798d57abbc094e082";
-const appShell = ["bahai-songs-1beccd3f4e99bc4c_bg.wasm","bahai-songs-f1d447def13150a5.js","icon.svg","index.html","manifest.webmanifest","tailwind-db1d2260ea1f0ad1.css"].map((file) => new URL(file, scope).pathname);
+const cacheName = prefix + "f94575634759aedab4edfc9700ae99f1ac2115dba00b2ba52262bd872802299c";
+const appShell = ["bahai-songs-45b9cbe1e8ddc920_bg.wasm","bahai-songs-de243f4e15578680.js","icon.svg","index.html","manifest.webmanifest","tailwind-9087ab94921d06d8.css"].map((file) => new URL(file, scope).pathname);
 const index = new URL('index.html', scope).pathname;
 
 self.addEventListener('install', (event) => {
